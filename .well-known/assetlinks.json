@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.uchiwa_alli.twa",
+        "sha256_cert_fingerprints": ["C3:B8:89:51:D4:29:EA:F5:09:A8:6D:5C:40:11:8C:A7:6B:02:B4:FD:03:CA:AF:F3:42:74:CE:B8:72:CE:21:FB"]
+      }
+    }]
